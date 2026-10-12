@@ -4934,16 +4934,16 @@ KAGOYAの14日無料は素直に「あり」だと思ってます。14日あれ�
 &lt;h2 id="ダウンロードが遅い問題vpsでどう解決するの"&gt;ダウンロードが遅い問題、VPSでどう解決するの？&lt;/h2&gt;
 &lt;p&gt;VPSはデータセンターに置かれたサーバーで、Civitaiのサーバーとの間が広帯域で直結されています。自宅回線を一切経由しないので、自分のインターネット環境が遅くてもまったく関係ない。&lt;/p&gt;
 &lt;p&gt;コマンド1本叩いて、あとは放置するだけです。&lt;/p&gt;
-&lt;p&gt;bash&lt;/p&gt;
-&lt;h1 id="civitaiのapiキーを環境変数に設定"&gt;CivitaiのAPIキーを環境変数に設定&lt;/h1&gt;
-&lt;p&gt;export CIVITAI_TOKEN=&amp;ldquo;your_api_key_here&amp;rdquo;&lt;/p&gt;
-&lt;h1 id="バージョンidを指定してダウンロード"&gt;バージョンIDを指定してダウンロード&lt;/h1&gt;
-&lt;p&gt;VERSION_ID=654321
-curl -L &lt;br&gt;
--H &amp;ldquo;Authorization: Bearer ${CIVITAI_TOKEN}&amp;rdquo; &lt;br&gt;
-&amp;ldquo;&lt;a href="https://civitai.com/api/download/models/$%7BVERSION_ID%7D%22"&gt;https://civitai.com/api/download/models/${VERSION_ID}&amp;quot;&lt;/a&gt; &lt;br&gt;
--o ~/models/checkpoints/model.safetensors&lt;/p&gt;
-&lt;p&gt;コマンドを叩いたら別の作業をしていればいい。「ダウンロードバーをじっと眺める時間」が丸ごと消えます。&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# CivitaiのAPIキーを環境変数に設定&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;export CIVITAI_TOKEN&lt;span style="color:#f92672"&gt;=&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;your_api_key_here&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# バージョンIDを指定してダウンロード&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;VERSION_ID&lt;span style="color:#f92672"&gt;=&lt;/span&gt;&lt;span style="color:#ae81ff"&gt;654321&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl -L &lt;span style="color:#ae81ff"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -H &lt;span style="color:#e6db74"&gt;&amp;#34;Authorization: Bearer &lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;CIVITAI_TOKEN&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#e6db74"&gt;&amp;#34;https://civitai.com/api/download/models/&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;VERSION_ID&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -o ~/models/checkpoints/model.safetensors
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;コマンドを叩いたら別の作業をしていればいい。「ダウンロードバーをじっと眺める時間」が丸ごと消えます。&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="ローカルpcがcivitaiで重くなるのはなぜ"&gt;ローカルPCがCivitaiで重くなるのはなぜ？&lt;/h2&gt;
 &lt;p&gt;モデルを大量に保存し続けると、PCのSSDが圧迫されます。具体的な数字を見ておきましょう。&lt;/p&gt;
@@ -4982,8 +4982,7 @@ curl -L &lt;br&gt;
 &lt;p&gt;SSDが圧迫されると、PCの動作全体が重くなります。「Civitaiのせいでパソコン全体が重い」という状態はこれが原因です。VPSにモデルを逃がせば、PCのSSDを一切消費しません。&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="vpsに移すと何が変わるの"&gt;VPSに移すと何が変わるの？&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;① ダウンロードが爆速になる&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;繰り返しになりますが、これが一番大きい。6GBのチェックポイントが数分で落ちてくる感覚は、一度体験すると戻れないです。&lt;/p&gt;</description></item><item><title>【全自動】Claude 3.5 Sonnet×VPSで「全自動リサーチAI」を作る方法【2026年版】</title><link>https://naruhodo-lab.uk/usecase/guide-auto_research_ai/</link><pubDate>Wed, 01 Jul 2026 12:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-auto_research_ai/</guid><description>&lt;h1 id="claude-35-sonnetvpsで全自動リサーチaiを作る"&gt;Claude 3.5 Sonnet×VPSで「全自動リサーチAI」を作る&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;① ダウンロードが爆速になる&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>【全自動】Claude 3.5 Sonnet×VPSで「全自動リサーチAI」を作る方法【2026年版】</title><link>https://naruhodo-lab.uk/usecase/guide-auto_research_ai/</link><pubDate>Wed, 01 Jul 2026 12:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-auto_research_ai/</guid><description>&lt;h1 id="claude-35-sonnetvpsで全自動リサーチaiを作る"&gt;Claude 3.5 Sonnet×VPSで「全自動リサーチAI」を作る&lt;/h1&gt;
 &lt;h2 id="最初に結論を書いておきます"&gt;最初に結論を書いておきます&lt;/h2&gt;
 &lt;p&gt;正直に言うと、この仕組みを作る前は「競合調査・ニュース収集・市場分析」を毎日ちまちまブラウザで開いてコピペして…という時間をそこそこ使っていました。&lt;/p&gt;
 &lt;p&gt;VPS上にClaude APIと連携した自動リサーチを組んだら、&lt;strong&gt;朝起きたらSlackにレポートが届いている状態&lt;/strong&gt;になった。これ、一度やると戻れないです。&lt;/p&gt;

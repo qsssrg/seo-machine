@@ -28,9 +28,8 @@ ChatGPTのような自分専用チャットを建てたい場合は、&lt;a href
 &lt;h2 id="vps-ウェブuiのアクセス方法と公開設定"&gt;VPS ウェブUIのアクセス方法と公開設定&lt;/h2&gt;
 &lt;p&gt;ここを知らないまま進む人が意外と多いので、先に書いておきます。&lt;/p&gt;
 &lt;p&gt;ForgeもA1111も、デフォルト設定では &lt;code&gt;127.0.0.1:7860&lt;/code&gt;（ローカルホスト）にしか接続を受け付けません。VPS外のブラウザからアクセスするには、&lt;strong&gt;&lt;code&gt;--listen&lt;/code&gt; オプション付きで起動する&lt;/strong&gt;必要があります。&lt;/p&gt;
-&lt;p&gt;bash
-bash webui.sh &amp;ndash;listen &amp;ndash;port 7860 &amp;ndash;api&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;--listen&lt;/code&gt; を付けると、VPSのグローバルIPに対してポート7860でウェブUIが公開されます。あとはブラウザのアドレスバーに &lt;code&gt;http://&amp;lt;VPS_IP&amp;gt;:7860&lt;/code&gt; を入力するだけで、画像生成UIが開きます。&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;bash webui.sh --listen --port &lt;span style="color:#ae81ff"&gt;7860&lt;/span&gt; --api
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;code&gt;--listen&lt;/code&gt; を付けると、VPSのグローバルIPに対してポート7860でウェブUIが公開されます。あとはブラウザのアドレスバーに &lt;code&gt;http://&amp;lt;VPS_IP&amp;gt;:7860&lt;/code&gt; を入力するだけで、画像生成UIが開きます。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;セキュリティ面での注意&lt;/strong&gt;：&lt;code&gt;--listen&lt;/code&gt; で起動するとインターネット上に開放された状態になります。不特定多数からのアクセスを防ぐために、以下のいずれかの対応を取ることを推奨します。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;--gradio-auth ユーザー名:パスワード&lt;/code&gt; オプションでパスワード認証をかける&lt;/li&gt;

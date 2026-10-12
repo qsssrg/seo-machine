@@ -6007,12 +6007,12 @@ CPU・メモリ・ストレージが詰まっている状態。診断して確�
 &lt;hr&gt;
 &lt;h2 id="vpsが遅いとき最初にやること30秒診断"&gt;VPSが遅いとき、最初にやること【30秒診断】&lt;/h2&gt;
 &lt;p&gt;「VPSが遅い」と感じたら、プラン変更の前にまずこれをやってください。SSHで接続してコマンドを2つ打つだけです。&lt;/p&gt;
-&lt;p&gt;bash&lt;/p&gt;
-&lt;h1 id="cpuメモリをリアルタイムで確認"&gt;CPU・メモリをリアルタイムで確認&lt;/h1&gt;
-&lt;p&gt;top&lt;/p&gt;
-&lt;h1 id="ストレージのio待ちを確認2秒おきに表示"&gt;ストレージのI/O待ちを確認（2秒おきに表示）&lt;/h1&gt;
-&lt;p&gt;vmstat 2 5&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;code&gt;top&lt;/code&gt;の見方：&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# CPU・メモリをリアルタイムで確認&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;top
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# ストレージのI/O待ちを確認（2秒おきに表示）&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;vmstat &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;5&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;code&gt;top&lt;/code&gt;の見方：&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;%CPU&lt;/code&gt;が常時80〜100% → CPUプランをアップグレード&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;Swap&lt;/code&gt;の使用量が増えている → メモリプランをアップグレード&lt;/li&gt;
