@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VPS 活用 on AIツール向けVPS比較ガイド【2026年最新】初心者でもわかる選び方</title><link>https://naruhodo-lab.uk/tags/vps-%E6%B4%BB%E7%94%A8/</link><description>Recent content in VPS 活用 on AIツール向けVPS比較ガイド【2026年最新】初心者でもわかる選び方</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Sun, 26 Jul 2026 12:00:00 +0900</lastBuildDate><atom:link href="https://naruhodo-lab.uk/tags/vps-%E6%B4%BB%E7%94%A8/index.xml" rel="self" type="application/rss+xml"/><item><title>【2026年版】「VPSがハッキングされたかも？」不正アクセスを防ぐための初期設定とfail2ban導入</title><link>https://naruhodo-lab.uk/usecase/guide-fail2ban_security/</link><pubDate>Sun, 26 Jul 2026 12:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-fail2ban_security/</guid><description>&lt;h1 id="2026年版vpsがハッキングされたかも不正アクセスを防ぐための初期設定とfail2ban導入"&gt;【2026年版】「VPSがハッキングされたかも？」不正アクセスを防ぐための初期設定とfail2ban導入&lt;/h1&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VPS 活用 on AI向けVPS比較｜ChatGPT・Claude Codeに合う選び方【2026年最新】</title><link>https://naruhodo-lab.uk/tags/vps-%E6%B4%BB%E7%94%A8/</link><description>Recent content in VPS 活用 on AI向けVPS比較｜ChatGPT・Claude Codeに合う選び方【2026年最新】</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Sun, 26 Jul 2026 12:00:00 +0900</lastBuildDate><atom:link href="https://naruhodo-lab.uk/tags/vps-%E6%B4%BB%E7%94%A8/index.xml" rel="self" type="application/rss+xml"/><item><title>【2026年版】「VPSがハッキングされたかも？」不正アクセスを防ぐための初期設定とfail2ban導入</title><link>https://naruhodo-lab.uk/usecase/guide-fail2ban_security/</link><pubDate>Sun, 26 Jul 2026 12:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-fail2ban_security/</guid><description>&lt;h1 id="2026年版vpsがハッキングされたかも不正アクセスを防ぐための初期設定とfail2ban導入"&gt;【2026年版】「VPSがハッキングされたかも？」不正アクセスを防ぐための初期設定とfail2ban導入&lt;/h1&gt;
 &lt;hr&gt;
 &lt;h2 id="先に結論を書きます"&gt;先に結論を書きます&lt;/h2&gt;
 &lt;p&gt;VPS契約してIPが割り当てられた瞬間から、ボットが来ます。これ、全員が通る道です。自分も最初にログ見て「えっ」ってなったけど、別に狙われてるわけじゃない。世界中のボットが片っ端からIPを叩いてるだけ。&lt;/p&gt;
@@ -3646,7 +3646,7 @@ GPU摩耗コスト: RTX 3080（12万円）を3年で償却
 			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;自分の場合、最初はSD v1.5系だけ使うつもりで4GBプランにしたら、すぐSDXLを試したくなって結局8GBプランに上げた。最初から8GB以上を選んでおくほうが後悔が少ない。&lt;/p&gt;</description></item><item><title>【2026年版】SDXLのLoRA学習をローカルPCではなくVPSで行うメリットとおすすめサーバー</title><link>https://naruhodo-lab.uk/usecase/guide-lora_training_vps/</link><pubDate>Sun, 05 Jul 2026 08:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-lora_training_vps/</guid><description>&lt;h1 id="sdxlのlora学習をvpsで行うメリットとおすすめサーバー"&gt;SDXLのLoRA学習をVPSで行うメリットとおすすめサーバー&lt;/h1&gt;
+&lt;p&gt;自分の場合、最初はSD v1.5系だけ使うつもりで4GBプランにしたら、すぐSDXLを試したくなって結局8GBプランに上げた。最初から8GB以上を選んでおくほうが後悔が少ない。&lt;/p&gt;</description></item><item><title>SDXLのLoRA学習はVPSが安い？ローカルPCとのコスト比較【2026年版】</title><link>https://naruhodo-lab.uk/usecase/guide-lora_training_vps/</link><pubDate>Sun, 05 Jul 2026 08:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-lora_training_vps/</guid><description>&lt;h1 id="sdxlのlora学習をvpsで行うメリットとおすすめサーバー"&gt;SDXLのLoRA学習をVPSで行うメリットとおすすめサーバー&lt;/h1&gt;
 &lt;hr&gt;
 &lt;h2 id="筆者の結論まずここだけ読んで"&gt;筆者の結論（まずここだけ読んで）&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;月数本ペースでLoRAを作るなら、RTX 4090を買うよりGPU VPSの時間課金のほうが安い。損益分岐点を計算したら6〜8年後だった。&lt;/strong&gt;&lt;/p&gt;
@@ -4917,7 +4917,7 @@ Difyには Notion連携機能があり、APIキーを設定すれば定期的に
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;損益分岐点を出しておく。&lt;/strong&gt;
 KAGOYAの時間課金（Linuxプラン、1コア/1GB）は約0.4円/時間。
-XServerの月990円を時間換算すると、990 ÷ 0.4 = 2,475時間……ではなく、月の時間数（744時間）で割ると1.3円/時間。&lt;/p&gt;</description></item><item><title>【機密データOK】AnythingLLMをVPSに構築！社内ドキュメントでRAGを始める方法【2026年版】</title><link>https://naruhodo-lab.uk/usecase/guide-anythingllm_rag/</link><pubDate>Sun, 28 Jun 2026 16:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-anythingllm_rag/</guid><description>&lt;h1 id="anythingllmをvpsに構築して社内ドキュメントでragを始める"&gt;AnythingLLMをVPSに構築して社内ドキュメントでRAGを始める&lt;/h1&gt;
+XServerの月990円を時間換算すると、990 ÷ 0.4 = 2,475時間……ではなく、月の時間数（744時間）で割ると1.3円/時間。&lt;/p&gt;</description></item><item><title>AnythingLLMをVPSに構築｜社内文書でRAGを始める方法【2026年版】</title><link>https://naruhodo-lab.uk/usecase/guide-anythingllm_rag/</link><pubDate>Sun, 28 Jun 2026 16:00:00 +0900</pubDate><guid>https://naruhodo-lab.uk/usecase/guide-anythingllm_rag/</guid><description>&lt;h1 id="anythingllmをvpsに構築して社内ドキュメントでragを始める"&gt;AnythingLLMをVPSに構築して社内ドキュメントでRAGを始める&lt;/h1&gt;
 &lt;hr&gt;
 &lt;h2 id="筆者の結論最初に読んでください"&gt;筆者の結論（最初に読んでください）&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;はっきり書いておきます。AnythingLLMのRAG構築に、GPUは要りません。&lt;/strong&gt;&lt;/p&gt;
