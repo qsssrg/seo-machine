@@ -43,7 +43,7 @@
 </span></span><span style=display:flex><span>mkdir -p ~/notebooks
 </span></span></code></pre></div><p><code>ip = '127.0.0.1'</code>（localhost）にしておくのが重要です。ここを<code>0.0.0.0</code>にして直接外部公開するのはセキュリティ的にやめた方がいい。「動いた！」で満足してそのまま放置するのが一番怖いパターンです。nginxを噛ませてHTTPSで公開するのが正しい順番です（ステップ4でやります）。面倒くさく見えるかもしれないけど、ここを省くのはノーヘルで走るようなものなので飛ばさないでください。</p><hr><h2 id=ステップ3-systemdで常駐化>ステップ3: systemdで常駐化</h2><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-bash data-lang=bash><span style=display:flex><span>sudo nano /etc/systemd/system/jupyterlab.service
 </span></span></code></pre></div><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-ini data-lang=ini><span style=display:flex><span><span style=color:#66d9ef>[Unit]</span>
-</span></span><span style=display:flex><span><span style=color:#a6e22e>Description</span><span style=color:#f92672>=</span><span style=color:#e6db74>JupyterLab Server</span>
+</span></span><span style=display:flex><span><span style=color:#a6e22e>Description=JupyterLab Server</span>
 </span></span><span style=display:flex><span><span style=color:#a6e22e>After</span><span style=color:#f92672>=</span><span style=color:#e6db74>network.target</span>
 </span></span><span style=display:flex><span>
 </span></span><span style=display:flex><span><span style=color:#66d9ef>[Service]</span>
